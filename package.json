@@ -33,7 +33,7 @@
     "@aws-sdk/client-scheduler": "^3.1154.0",
     "@aws-sdk/client-secrets-manager": "^3.1154.0",
     "@aws-sdk/lib-dynamodb": "^3.1154.0",
-    "aws-cdk-lib": "^2.274.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1"
   }
 }
